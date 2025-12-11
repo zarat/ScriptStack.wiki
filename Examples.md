@@ -22,6 +22,8 @@ class ScriptStack : Host
     {
     
         manager = new Manager();
+
+        manager.LoadComponents(".\Plugins");
  
         manager.Register(new Routine((Type)null, "print", (Type)null));
  
