@@ -42,8 +42,11 @@ try {
 	#>
 
     while (-not $interpreter.Finished) {
-        $interpreter.Interpret()
+        [void]$interpreter.Interpret()
     }
+
+    "Finished: $($interpreter.Finished)"
+    "Result/Stack (debug): " + ($interpreter | Format-List * | Out-String)
 	
 }
 catch [ScriptStack.Runtime.ScriptStackException] {
