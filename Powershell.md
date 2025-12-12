@@ -1,4 +1,4 @@
-```
+```Powershell
 param(
     [Parameter(Mandatory=$true)]
     [string] $ScriptPath
