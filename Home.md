@@ -2,7 +2,7 @@ Welcome to the ScriptStack wiki!
 
 ## Datentypen
 
-| Typ     | Format / Basis              | Signifikanz (ca.) | Wertebereich (ca.)                 
+| Typ     | Format / Basis              | Signifikanz (ca.) | Wertebereich (ca.)            |     
 |---------|------------------------------|-------------------|------------------------------------|
 | Char    | Unicode (UTF-16 Code Unit)   | –                 | 0 bis 65 535                       |
 | Int     | 32-bit, signed               | –                 | -2 147 483 648 bis 2 147 483 647   |
@@ -10,3 +10,13 @@ Welcome to the ScriptStack wiki!
 | Double  | IEEE-754 binär64             | ~15–16 Stellen    | 5e-324 bis 1.8e308                 |
 | Decimal | Dezimal (128-bit, 96 Mantisse + Skala) | ~28–29 Stellen | ±7.9e28 (bis 28 Nachkommastellen) |
 | String  | UTF-16 Text                  | –                 | (variabel)                         | 
+
+
+## Operations
+
+| Operator | Operation | Beispiel |
+|----------|-----------|----------|
+|&|BITWISE AND| x &= 101b; |
+|\||BITWISE OR| x \|= 101b; |
+|^|BITWISE XOR| x ^= 101b; |
+|~|BITWISE NOT| x ~= 101b; |
