@@ -19,6 +19,6 @@ Welcome to the ScriptStack wiki!
 |&|BITWISE AND| var x = 1010b; <br> x &= 10b; <br> 10 |
 |\||BITWISE OR| var x = 1010b; <br> x \|= 10b; <br> 1010 |
 |^|BITWISE XOR| var x = 1010b; <br> x ^= 10b; <br> 1000 |
-|~|BITWISE NOT| var x = 1010b; <br> x ~= 10b; <br> 11111111111111111111111111111101 |
+|~|BITWISE NOT| var x = 1010b; <br> x = ~x; <br> 11111111111111111111111111111101 |
 |<<|SHIFT LEFT| var x = 1010b; <br> x << 1; <br> 10100 |
 |>>|SHIFT RIGHT| var x = 1010b; <br> x >> 1; <br> 101 |
