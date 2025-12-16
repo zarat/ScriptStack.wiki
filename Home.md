@@ -22,7 +22,7 @@ Es gibt 3 Arten von Speicher
 
 ### Variablen
 
-```
+```Javascript
 var scriptVariable;
 shared globalVariable;
 var other = 1; // Globalen und Script-Variablen darf außerhalb von Funktionen kein Wert zugewiesen werden
@@ -34,7 +34,7 @@ function main() {
         scriptVariable = 10;
     }
 
-    sharedVariable = scriptVariable * 2;
+    globalVariable = scriptVariable * 2;
 
 }
 ```
