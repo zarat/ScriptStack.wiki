@@ -16,6 +16,40 @@ Es gibt 3 Arten von Speicher
 - Script Variablen - Variablen die am Beginn eines Script (außerhalb von Funktionen) deklariert werden sind von jeder Funktion im Script aus erreichbar.
 - Globale Variablen - Script Variablen die mit dem Keyword `shared` statt `var` deklariert werden sind "global" und von allen laufenden Scripten aus erreichbar.
 
+## Syntax
+
+### Variablen
+
+```
+var scriptVariable;
+shared globalVariable;
+var other = 1; // Globalen und Script-Variablen darf außerhalb von Funktionen kein Wert zugewiesen werden
+
+function main() {
+
+    var localVariable = 1;
+    if(localVariable > 0) {
+        scriptVariable = 10;
+    }
+
+    while(scriptVariable > 0) {
+        scriptVariable--;
+    }
+
+    var array = ["a", "b", "c"];
+    var element;
+    for(element in array) {
+        print(element);
+    }
+
+    var liste = { "name": "jango", "alter": 10, "wohnort": "wien" };
+    var key, val;
+    for(key, val in liste) {
+        Print(key + " = " + val);
+    }
+
+}
+```
 ## Datentypen
 
 | Typ     | Format / Basis              | Signifikanz (ca.) | Wertebereich (ca.)            |     
