@@ -32,21 +32,7 @@ function main() {
         scriptVariable = 10;
     }
 
-    while(scriptVariable > 0) {
-        scriptVariable--;
-    }
-
-    var array = ["a", "b", "c"];
-    var element;
-    for(element in array) {
-        print(element);
-    }
-
-    var liste = { "name": "jango", "alter": 10, "wohnort": "wien" };
-    var key, val;
-    for(key, val in liste) {
-        Print(key + " = " + val);
-    }
+    sharedVariable = scriptVariable * 2;
 
 }
 ```
