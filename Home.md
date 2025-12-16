@@ -1,6 +1,6 @@
 Welcome to the ScriptStack wiki!
 
-Scriptstack ist eine Scriptsprache bestehend aus einem Lexer, einem Parser und einem Interpreter. ScriptStack verwendet keinen klassischen AST sondern emittiert beim parsen eine lineare Liste von Instruktionen und definiert eine Adresse als Einstiegspunkt.
+Scriptstack ist eine Scriptsprache bestehend aus einem Lexer, einem Parser und einem Interpreter. ScriptStack verwendet keinen klassischen AST sondern emittiert beim parsen eine lineare Liste von Instruktionen und definiert die Adresse der "main" Funktion (falls vorhanden) als Einstiegspunkt. Man kann auch jede andere Funktion als Einstiegspunkt wählen.
 
 Während der Expression Compilation werden temporäre Variablen in Form von "[FunctionFrame:Index]" Slots alloziert. Beim Verlassen eines FunctionFrames werden diese Slots wieder freigegeben.
 
