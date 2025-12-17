@@ -1,14 +1,16 @@
 Powershell 7
 
 ```Powershell
+# First add DLL into Powershell Session
+# Add-Type -Path .\ScriptStack.dll -ErrorAction Stop
+
 param(
     [Parameter(Mandatory=$true)]
-    [string] $ScriptPath
+    [string] $ScriptPath # absolute!
 )
 
 # (damit LoadComponents stimmt)
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
-Add-Type -Path (Join-Path $root "ScriptStack.dll")
 
 class PsHost : ScriptStack.Runtime.Host {
     
@@ -34,14 +36,14 @@ try {
     $interpreter = [ScriptStack.Runtime.Interpreter]::new($script)
     $interpreter.Handler = [PsHost]::new()
 
-	<#
+    <#
     foreach ($i in $script.Executable.Runnable) {
         $tmp = "$($i.Address) :: $($i.OpCode)"
         if ($null -ne $i.First)  { $tmp += " - $($i.First.Value)"  }
         if ($null -ne $i.Second) { $tmp += " - $($i.Second.Value)" }
         Write-Host $tmp
     }
-	#>
+    #>
 
     while (-not $interpreter.Finished) {
         [void]$interpreter.Interpret()
