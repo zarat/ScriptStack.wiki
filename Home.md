@@ -37,6 +37,7 @@ Variablen werden i.d.R mit dem keyword `var` deklariert. Globale Variablen werde
 ```Javascript
 var scriptVariable;
 shared globalVariable;
+
 var other = 1; // Globalen und Script-Variablen darf außerhalb von Funktionen kein Wert zugewiesen werden
 
 function main() {
@@ -44,6 +45,52 @@ function main() {
     var localVariable = 1;
 
     globalVariable = scriptVariable * 2;
+
+    var a = 1; // Integer
+    a = 1.1; // Decimal (128 Bit) => default
+    a = 1.1f; // Float (32 Bit)
+    a = 1.1d; // Double (64 Bit)
+
+    a = 'a'; // 97 (1 Char)
+
+    a = "Hello ScriptStack!"; // String
+
+    var arr = [1, 2, 3]; // Array
+    var elem;
+    foreach(elem in arr) {
+        print(elem);
+    }
+
+    var obj = { "name: "Manuel", "alter": 42 }; // Objekt
+    var key, val;
+    foreach(key, val in obj) {
+        print("key=" + key + " val=" + val);
+    }
+
+}
+```
+
+### Bedingungen
+
+```
+function main() {
+
+    var a = 1;
+
+    switch(a) {
+        case 0: print("nothing");
+        case 1: print("something");
+    }
+
+    a = 0;
+
+    if(a == 0) {
+        print("no a");
+    }
+
+    while(a < 10) {
+        a++;
+    }
 
 }
 ```
