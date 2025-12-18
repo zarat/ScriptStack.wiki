@@ -14,14 +14,26 @@ Für jede Funktion wird ein eigener FunctionFrame erstellt in dem lokale Variabl
 
 Es gibt 3 Arten von Speicher
 
-- Lokale Variablen - Variablen die innerhalb von Funktionen deklariert werden sind auch nur innerhalb dieser Funktion erreichbar.
-- Script Variablen - Variablen die am Beginn eines Script (außerhalb von Funktionen) deklariert werden sind von jeder Funktion im Script aus erreichbar.
-- Globale Variablen - Script Variablen die mit dem Keyword `shared` statt `var` deklariert werden sind "global" und von allen laufenden Scripten aus erreichbar.
+- Lokale Variablen - Variablen die innerhalb von Funktionen deklariert werden sind auch nur innerhalb dieser Funktion erreichbar. Zugriff auf lokale Variablen via `Interpreter.LocalMemory`.
+- Script Variablen - Variablen die am Beginn eines Script (außerhalb von Funktionen) deklariert werden sind von jeder Funktion im Script aus erreichbar. Zugriff auf Script Variablen via `Script.ScriptMemory`.
+- Globale Variablen - Script Variablen die mit dem Keyword `shared` statt `var` deklariert werden sind "global" und von allen laufenden Scripten aus erreichbar. Zugriff auf globale Variablen via `Manager.GlobalMemory`.
+
+## Datentypen
+
+| Typ     | Format / Basis              | Signifikanz (ca.) | Wertebereich (ca.)            |     
+|---------|------------------------------|-------------------|------------------------------------|
+| Char    | Unicode (UTF-16 Code Unit)   | –                 | 0 bis 65 535                       |
+| Int     | 32-bit, signed               | –                 | -2 147 483 648 bis 2 147 483 647   |
+| Single  | IEEE-754 binär32             | ~7 Dezimalstellen | 1.4e-45 bis 3.4e38                 |
+| Double  | IEEE-754 binär64             | ~15–16 Stellen    | 5e-324 bis 1.8e308                 |
+| Decimal | Dezimal (128-bit, 96 Mantisse + Skala) | ~28–29 Stellen | ±7.9e28 (bis 28 Nachkommastellen) |
+| String  | UTF-16 Text                  | –                 | (variabel)                         | 
 
 ## Syntax
 
 ### Variablen
 
+Variablen werden i.d.R mit dem keyword `var` deklariert. Globale Variablen werden mit `shared` deklariert. Außerhalb von Funktionen kann Variablen kein Wert zugewiesen werden!
 ```Javascript
 var scriptVariable;
 shared globalVariable;
@@ -30,25 +42,11 @@ var other = 1; // Globalen und Script-Variablen darf außerhalb von Funktionen k
 function main() {
 
     var localVariable = 1;
-    if(localVariable > 0) {
-        scriptVariable = 10;
-    }
 
     globalVariable = scriptVariable * 2;
 
 }
 ```
-## Datentypen
-
-| Typ     | Format / Basis              | Signifikanz (ca.) | Wertebereich (ca.)            |     
-|---------|------------------------------|-------------------|------------------------------------|
-| Char    | Unicode (UTF-16 Code Unit)   | –                 | 0 bis 65 535                       |
-| Int     | 32-bit, signed               | –                 | -2 147 483 648 bis 2 147 483 647   |
-| Float   | IEEE-754 binär32             | ~7 Dezimalstellen | 1.4e-45 bis 3.4e38                 |
-| Double  | IEEE-754 binär64             | ~15–16 Stellen    | 5e-324 bis 1.8e308                 |
-| Decimal | Dezimal (128-bit, 96 Mantisse + Skala) | ~28–29 Stellen | ±7.9e28 (bis 28 Nachkommastellen) |
-| String  | UTF-16 Text                  | –                 | (variabel)                         | 
-
 
 ## Bitwise Operations
 
