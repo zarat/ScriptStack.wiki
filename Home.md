@@ -48,7 +48,45 @@ function main() {
 }
 ```
 
-## Bitwise Operations
+## Operatoren
+
+### Arithmetic
+
+| Operator | Operation | Beispiel |
+|----------|-----------|----------|
+|+| Addition | var a = b + 1; <br> var a += 1; <br> a++; <br> ++a|
+|-| Subtraktion | var a = b - 1; <br> var a -= 1; <br> a--; <br> --a;|
+|*|Multiplikation| var a = b * 1; <br> var a *= 1; |
+|/|Division| var a = b / 1; <br> var a /= b;|
+|=|Assignment| var a = 1; |
+|+=|Plus Assignment| var a += 1; |
+|-=|Minus Assignment| var a -= 1; |
+|*=|Multiplication Assignment| var a *= 1; |
+|/=|Division Assignment| var a /= 1; |
+|++|Increment| Pre-Increment: ++a; <br> Post-Increment: a++; |
+|--|Decrement| Pre-Decrement: --a; <br> Post Decrement: a--; |
+
+### Relation
+
+| Operator | Operation | Beispiel |
+|----------|-----------|----------|
+|==|Comparision| if(a == 1) { ... }; |
+|!=|Negation| if(a != 1) { ... }; |
+|<|Lower| if(a < 1) { ... }; |
+|!<|Not lower| if(a !< 1) { ... }; |
+|<=|Lower or equal| if(a <= 1) { ... }; |
+|>|Greater| if(a > 1) { ... }; |
+|!>|Not greater| if(a !> 1) { ... }; |
+|>=|Greater or equal| if(a >= 1) { ... }; |
+
+### Logic
+
+| Operator | Operation | Beispiel |
+|----------|-----------|----------|
+|&&|Logical AND| if(a && b) { ... } |
+|\|\||Logical OR| if(a || b) { ... } |
+
+### Binary
 
 | Operator | Operation | Beispiel |
 |----------|-----------|----------|
