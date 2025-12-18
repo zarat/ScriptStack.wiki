@@ -84,7 +84,7 @@ function main() {
 | Operator | Operation | Beispiel |
 |----------|-----------|----------|
 |&&|Logical AND| if(a && b) { ... } |
-|\|\||Logical OR| if(a || b) { ... } |
+|\|\||Logical OR| if(a \|\| b) { ... } |
 
 ### Binary
 
