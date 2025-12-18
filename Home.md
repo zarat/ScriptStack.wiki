@@ -33,7 +33,7 @@ Es gibt 3 Arten von Speicher
 
 ### Variablen
 
-Variablen werden i.d.R mit dem keyword `var` deklariert. Globale Variablen werden mit `shared` deklariert. Außerhalb von Funktionen kann Variablen kein Wert zugewiesen werden!
+Variablen werden i.d.R mit dem keyword `var` deklariert. Außerhalb von Funktionen kann Variablen kein Wert zugewiesen werden! Globale Variablen werden mit `shared` und nur außerhalb von Funktionen deklariert.
 ```Javascript
 var scriptVariable;
 shared globalVariable;
