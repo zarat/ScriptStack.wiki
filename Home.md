@@ -72,7 +72,7 @@ function main() {
 
 ### Bedingungen
 
-```
+```Javascript
 function main() {
 
     var a = 1;
