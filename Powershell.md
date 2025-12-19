@@ -9,6 +9,11 @@ param(
     [string] $ScriptPath # absolute!
 )
 
+# macht aus relativen/PS-Paths einen echten Windows-Pfad
+$ScriptPath = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($ScriptPath)
+# erzwinge absolut (falls jemand sowas wie "test.txt" gibt)
+$ScriptPath = [System.IO.Path]::GetFullPath($ScriptPath)
+
 # (damit LoadComponents stimmt)
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 
